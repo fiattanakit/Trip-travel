@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/ban.css">
+    <title>User Ban</title>
+</head>
+
+<body>
+    <div>
+        <p id="error">E <span>r</span>ror</p>
+        <p id="code">B<span>A</span><span>N</span></p>
+    </div>
+
+    <!-- ปุ่มที่แก้ไขเพิ่ม id -->
+    <button id="backButton" class="btn-back">Go Back to Home</button>
+    
+    <script>
+        // เพิ่มอีเว้นต์เมื่อคลิกปุ่ม
+        document.getElementById('backButton').addEventListener('click', function() {
+            // ส่งผู้ใช้งานกลับไปหน้า index.html
+            window.location.href = 'index.php';
+        });
+
+        // หรือถ้าต้องการใช้ history back
+        function goBack() {
+            window.history.back();
+        }
+    </script>
+</body>
+
+</html>
+

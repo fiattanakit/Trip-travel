@@ -1,0 +1,90 @@
+/* Set background to transparent for header form */
+.header-form {
+    background-color: transparent;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Form elements styling */
+.header-form input[type="text"], 
+.header-form input[type="email"], 
+.header-form input[type="number"], 
+.header-form textarea, 
+.header-form input[type="file"] {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    background-color: rgba(0, 0, 0, 0.5); /* สีดำโปร่งใส */
+    color: white; /* สีตัวอักษรให้มองเห็นชัด */
+    border: 1px solid #888; /* เส้นขอบที่ชัดขึ้น */
+    border-radius: 8px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+}
+
+/* Styling for the textarea */
+.header-form textarea {
+    resize: vertical; /* Allow vertical resizing */
+    height: 100px;
+}
+
+/* Styling the header title */
+.header-title h1 {
+    font-size: 56px;
+    color: #f9f9f9;
+    text-align: center;
+}
+
+.header-title p {
+    font-size: 25px;
+    color: #fbfbfb;
+    text-align: center;
+}
+
+/* Styling the header form */
+.header-form h4 {
+    font-size: 24px;
+    color: #faf7f7;
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+.header-form button {
+    background-color: #00796b;
+    color: white;
+    font-size: 18px;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    width: 100%;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Button hover effect */
+.header-form button:hover {
+    background-color: #004d40;
+}
+
+/* Image preview styling */
+#previewImage {
+    margin-top: 10px;
+    max-width: 100%;
+    display: block;
+}
+
+/* Spacing and alignment for form labels */
+.header-form label {
+    font-size: 16px;
+    color: #71c1e3;
+    margin-top: 10px;
+    display: block;
+}
+
+/* General container styling */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}

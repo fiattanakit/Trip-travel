@@ -1,0 +1,32 @@
+.featured-item {
+    border: 1px solid #bbb; /* ขยายกรอบให้หนาขึ้น */
+    border-radius: 10px; /* เพิ่มความโค้งของมุม */
+    overflow: hidden; /* ป้องกันภาพล้นขอบ */
+  
+    padding: 5px; /* เพิ่มระยะห่างภายใน */
+}
+
+.featured-item img {
+    width: 100%; /* ให้ภาพเต็มกรอบ */
+    height: 300px; /* เพิ่มขนาดความสูงขึ้น 50% */
+    object-fit: cover; /* ให้ภาพเต็มพื้นที่โดยไม่เสียสัดส่วน */
+    border-bottom: 2px solid #bbb; /* ขยายเส้นแบ่งด้านล่าง */
+}
+
+.featured-item-content {
+    padding: 10px;
+    text-align: center;
+}
+.featured-item-content {
+    padding: 15px;
+    text-align: left; /* จัดข้อความไปทางซ้าย */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* จัดให้องค์ประกอบทั้งหมดชิดซ้าย */
+}
+
+.featured-item-content span,
+.featured-item-content p {
+    text-align: left; /* จัดข้อความแต่ละบรรทัดไปทางซ้าย */
+    margin: 5px 0; /* เพิ่มระยะห่างระหว่างบรรทัด */
+}

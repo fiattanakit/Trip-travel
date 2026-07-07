@@ -1,0 +1,215 @@
+/* === รีเซ็ตค่าเริ่มต้น === */
+body {
+    background-image: url('photo.jpg'); /* กำหนดเส้นทางของรูปภาพ */
+    background-size: cover; /* ทำให้รูปภาพเต็มหน้าจอ */
+    background-position: center center; /* จัดตำแหน่งของรูปภาพให้อยู่ตรงกลาง */
+    background-attachment: fixed; /* ให้พื้นหลังคงที่ขณะเลื่อนหน้า */
+    color: white; /* เปลี่ยนสีข้อความเป็นสีขาวเพื่อให้เห็นได้ชัด */
+    margin: 0; /* เอากรอบขอบของ body ออก */
+    font-family: Arial, sans-serif; /* ตั้งฟอนต์ให้สวยงาม */
+  }
+  
+  /* === กล่องค้นหา === */
+  .search-container {
+      background: rgba(255, 255, 255, 0.9); /* ใช้พื้นหลังขาวโปร่งแสง */
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+      flex-wrap: wrap; /* ทำให้รองรับการจัดเรียงใหม่เมื่อหน้าจอเล็กลง */
+  }
+  
+  /* === ช่องค้นหาที่ตั้ง === */
+  #location {
+      flex: 1; /* ให้ขยายตามพื้นที่ที่เหลือ */
+      max-width: 300px; /* กำหนดขนาดสูงสุด */
+      padding: 12px 15px;
+      font-size: 16px;
+      border: 2px solid #ddd;
+      border-radius: 8px;
+      transition: border-color 0.3s;
+  }
+  
+  #location:focus {
+      border-color: #4CAF50;
+      outline: none;
+  }
+  
+  /* === ช่องผู้เข้าพัก === */
+  #guests {
+      flex: 0 1 150px; /* กำหนดให้ไม่เกิน 150px และขยายได้เมื่อมีพื้นที่ */
+      padding: 12px 15px;
+      font-size: 16px;
+      border: 2px solid #ddd;
+      border-radius: 8px;
+      transition: border-color 0.3s;
+  }
+  
+  #guests:focus {
+      border-color: #4CAF50;
+      outline: none;
+  }
+  
+  /* === ปุ่มค้นหา === */
+  .search-container button {
+      background: #4CAF50;
+      color: white;
+      border: none;
+      cursor: pointer;
+      padding: 12px 20px;
+      font-size: 18px;
+      border-radius: 8px;
+      transition: all 0.3s;
+  }
+  
+  .search-container button:hover {
+      background: #348938;
+      transform: scale(1.05);
+  }
+  
+  /* === คอนเทนเนอร์หลัก === */
+  .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+      background-color: rgba(255, 255, 255, 0.8); /* สีพื้นหลังโปร่งแสง */
+      border-radius: 10px; /* ให้มุมมน */
+  }
+  
+  /* === ส่วนห่อ Date & Time === */
+  .datetime-wrapper {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      justify-content: space-between;
+      width: 100%;
+  }
+  
+  /* === กล่อง Check in / Check out === */
+  .datetime-group {
+      flex: 1;
+      min-width: 280px;
+      background: rgba(245, 245, 245, 0.9);
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+  }
+  
+  /* === ป้ายกำกับ === */
+  .label {
+      font-size: 16px;
+      font-weight: bold;
+      margin-bottom: 10px;
+      color: #333;
+  }
+  
+  /* === กลุ่มอินพุตวันที่และเวลา === */
+  .inputs {
+      display: flex;
+      gap: 10px;
+  }
+  
+  .inputs input {
+      flex: 1;
+      padding: 10px;
+      font-size: 16px;
+      border: 2px solid #ddd;
+      border-radius: 6px;
+      transition: border-color 0.3s;
+  }
+  
+  .inputs input:focus {
+      border-color: #4CAF50;
+      outline: none;
+  }
+  
+  /* === รายการโรงแรม === */
+  .hotel-list {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.8);
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  }
+  
+  /* === การ์ดโรงแรม === */
+  .hotel-card {
+      background: #fff;
+      width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease-in-out;
+      display: flex;
+      overflow: hidden;
+  }
+  
+  .hotel-card:hover {
+      transform: translateY(-5px);
+  }
+  
+  .hotel-card img {
+      width: 300px;
+      height: 200px;
+      object-fit: cover;
+  }
+  
+  .hotel-card .info {
+      padding: 15px;
+      flex: 1;
+  }
+  
+  .hotel-card .info h3 {
+      margin: 0 0 10px 0;
+      font-size: 24px;
+      color: #333;
+  }
+  
+  .hotel-card .info p {
+      margin: 0;
+      font-size: 20px;
+      color: #666;
+  }
+  
+  /* === รองรับหน้าจอเล็ก === */
+  @media (max-width: 768px) {
+      .search-container {
+          flex-direction: column;
+          gap: 15px; /* ระยะห่างระหว่างช่อง */
+      }
+  
+      #location, 
+      #guests {
+          width: 100%; /* ช่องจะขยายเต็มความกว้าง */
+          max-width: none; /* ไม่จำกัดขนาดสูงสุด */
+      }
+  
+      .search-container button {
+          width: 100%; /* ปุ่มจะขยายเต็มความกว้าง */
+      }
+  
+      .datetime-wrapper {
+          flex-direction: column;
+          align-items: center;
+      }
+  
+      .datetime-group {
+          width: 100%;
+      }
+  
+      .hotel-card {
+          flex-direction: column;
+      }
+  
+      .hotel-card img {
+          width: 100%;
+          height: auto;
+      }
+  }
